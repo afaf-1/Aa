@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>تم تسجيل الدخول</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+    .container { text-align: center; animation: fadeIn .6s ease; }
+    .circle {
+      width: 90px; height: 90px;
+      background: #22c55e;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 28px;
+      animation: pop .5s cubic-bezier(.175,.885,.32,1.275);
+    }
+    .circle svg { width: 44px; height: 44px; }
+    h1 { font-size: 2rem; font-weight: 700; color: #111827; margin-bottom: 10px; }
+    p  { font-size: 1rem; color: #6b7280; }
+    @keyframes fadeIn { from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:translateY(0)} }
+    @keyframes pop    { from{transform:scale(0);opacity:0} to{transform:scale(1);opacity:1} }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="circle">
+      <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"
+           stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="20 6 9 17 4 12"/>
+      </svg>
+    </div>
+    <h1>تم تسجيل دخولك</h1>
+    <p>مرحباً بك 👋</p>
+  </div>
+</body>
+</html>
